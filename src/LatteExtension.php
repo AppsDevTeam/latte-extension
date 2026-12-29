@@ -32,14 +32,14 @@ final class LatteExtension extends Latte\Extension
 	public function createV(): Latte\Compiler\Node
 	{
 		return new Latte\Compiler\Nodes\AuxiliaryNode(
-			fn (Latte\Compiler\PrintContext $context) => $context->format("echo '?v=". $this->getVersion() ."'")
+			fn (Latte\Compiler\PrintContext $context) => $context->format("echo '?v=". $this->getVersion() ."';")
 		);
 	}
 
 	public function createVn(): Latte\Compiler\Node
 	{
 		return new Latte\Compiler\Nodes\AuxiliaryNode(
-			fn (Latte\Compiler\PrintContext $context) => $context->format("echo '" . $this->getVersion() . "'")
+			fn (Latte\Compiler\PrintContext $context) => $context->format("echo '" . $this->getVersion() . "';")
 		);
 	}
 
